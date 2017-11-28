@@ -27,7 +27,7 @@ If you are facing issues with the Developer Setup, check out the [Developer Setu
 3. From the list of Eclipse.org products select `Eclipse IDE for Committers`.
 4. Make sure the *Product Version* is set to *Oxygen* (not *Latest (Oxygen)*)
 5. Select *Next*
-6. In the now appearing list select the entry *Github Projects* and click the green plus symbol on the top right (You might have collapse the *Eclipse Projects* item to see the *Github Projects* item.
+6. In the now appearing list select the entry *Github Projects* and click the green plus symbol on the top right (You might have to collapse the *Eclipse Projects* item to see the *Github Projects* item.
 7. In the Resource URIs field enter `https://raw.githubusercontent.com/ConsistAnts/ConsistAnts/master/releng/de.hu_berlin.cchecker.releng/ConsistencyCheckingFramework.setup` and press *OK*
 8. A new entry *Consistency Checking Framework* should have appeared in the tree under `Github Projects > <User>`
 9. Double click this entry so that it appears in the bottom list of the dialog (*Consistency Checking Framework* should be the **only** item in the bottom list)
