@@ -226,7 +226,7 @@ Number of Traces;Average Trace Length;Alphabet Size
 Initial version
 ### Version 0.2
 
-* New mode `inspect` that can be used with `-automaton` or `-dataset` to print basic information on the models/datasets. See [Inspect examples](https://github.com/ThottChief/consistency-checking-dev-project/wiki/Using-the-Consistency-Checking-Command-Line-Interface#inspecting-an-existing-pdfa-or-dataset-file) 
+* New mode `inspect` that can be used with `-automaton` or `-dataset` to print basic information on the models/datasets. See [Inspect examples](https://github.com/ConsistAnts/ConsistAnts/wiki/Using-the-Consistency-Checking-Command-Line-Interface#inspecting-an-existing-pdfa-or-dataset-file) 
 * Remove debug output from `check` (counting lengths)
 * Report files of the CLI tool can now be viewed in the Plugin Report Viewer
 * `check` now support an additional parameter `-traversalThreshold <double>` that allows to set a value for the traversal threshold while creating the automaton footprint matrices. Very small values like `0.00000001` are already super effective. (Reduces time for borg1000-sre checking to 6s). However, the threshold will also decrease the accuracy of the checking result so be carefule!
