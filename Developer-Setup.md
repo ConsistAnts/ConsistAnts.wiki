@@ -4,7 +4,7 @@
 >
 > lbeurerkellner: Just hit me up if there are any questions or anything's unclear.
 
-If you are facing issues with the Developer Setup, check out the [Developer Setup FAQ](https://github.com/ThottChief/consistency-checking-dev-project/wiki/Developer-Setup-FAQ)
+If you are facing issues with the Developer Setup, check out the [Developer Setup FAQ](https://github.com/ConsistAnts/ConsistAnts/wiki/Developer-Setup-FAQ)
 
 ### Prerequisites
 
@@ -14,7 +14,7 @@ If you are facing issues with the Developer Setup, check out the [Developer Setu
 
 	It is crucial that we all use SSH authentication for the setup to work. So please make yourself familiar with `ssh-keygen` and the likes. See here https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/ for that. Make sure you add your public key to your github.
 	
-	You can test if your SSH authentication works by cloning the repository via this url: `git@github.com:ThottChief/consistency-checking-dev-project.git`. When using this URL you shouldn't be prompted for your GH username or password. Only your SSH passphrase will be necessary. If you are prompted for your GH credentials, something went wrong and you should review your steps.
+	You can test if your SSH authentication works by cloning the repository via this url: `git@github.com:ConsistAnts/ConsistAnts.git`. When using this URL you shouldn't be prompted for your GH username or password. Only your SSH passphrase will be necessary. If you are prompted for your GH credentials, something went wrong and you should review your steps.
 	
 3. Configure Git on your machine. Most importantly, this means that you use the same email address in your author information when making git commits. See here for that https://help.github.com/articles/setting-your-email-in-git/
 ### Developer Setup
@@ -28,8 +28,7 @@ If you are facing issues with the Developer Setup, check out the [Developer Setu
 4. Make sure the *Product Version* is set to *Oxygen* (not *Latest (Oxygen)*)
 5. Select *Next*
 6. In the now appearing list select the entry *Github Projects* and click the green plus symbol on the top right (You might have collapse the *Eclipse Projects* item to see the *Github Projects* item.
-7. Retrieve a raw URL of our .setup file in the Resource URIs field and press *OK*
-> To get a raw URL of our setup file you have to navigate to https://github.com/ThottChief/consistency-checking-dev-project/blob/master/releng/de.hu_berlin.cchecker.releng/ConsistencyCheckingFramework.setup in our repository and click the 'Raw' Button. You will then see a plain text version of the file in your browser. Simply copy the URL and use it as URL in the Installer.
+7. In the Resource URIs field enter `https://raw.githubusercontent.com/ConsistAnts/ConsistAnts/master/releng/de.hu_berlin.cchecker.releng/ConsistencyCheckingFramework.setup` and press *OK*
 8. A new entry *Consistency Checking Framework* should have appeared in the tree under `Github Projects > <User>`
 9. Double click this entry so that it appears in the bottom list of the dialog (*Consistency Checking Framework* should be the **only** item in the bottom list)
 10. Select *Next*
