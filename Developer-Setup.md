@@ -41,17 +41,6 @@ Right after startup, the IDE will perform a setup task to create the development
 
 After the setup has finished, you will see 3 main Eclipse Working Sets in the Package Explorer on the left. By expanding these Working Sets you can explore the repository content. (You'll have to close the Welcome view if it pops up)
 
-### Initial Repository content
-
-For now we only have some dummy content in the repository:
-
-For an example of a **simple JUnit test** open the class `DummyTest` in the `de.hu_berlin.cchecker.core.tests` bundle.
-
-For an example of a **SWTBot UI test** open the class `DummySwtBotTest`
-in the `de.hu_berlin.cchecker.ui.tests` bundle.
-
-The `de.hu_berlin.cchecker.ui` bundle contains a sample UI contribution just for demonstration purposes.
-
 ### Maven Build
 
 To perform a maven build, just run
