@@ -1,3 +1,5 @@
+> If need instructions on how to obtain the `cchecker.jar` file, please have a look at the [Creating cchecker.jar article](https://github.com/ConsistAnts/ConsistAnts/wiki/Creating-cchecker.jar).
+
 We recommend to use the command line tool jar file.
 
 To get the help text of the command line tool execute:
